@@ -12,7 +12,7 @@ Video links in search bar     | [#35](https://github.com/theScrabi/NewPipe/issue
 Search bar suggestions        | [#5](https://github.com/theScrabi/NewPipe/issues/5)
 Playlists support             | [#54](https://github.com/theScrabi/NewPipe/issues/54), [#98](https://github.com/theScrabi/NewPipe/issues/98)
 Play in background            | [#63](https://github.com/theScrabi/NewPipe/issues/63), [#76](https://github.com/theScrabi/NewPipe/issues/76), [#98](https://github.com/theScrabi/NewPipe/issues/98)
-Handle SHARE intents          | 
+Handle SHARE intents          | [#84](https://github.com/theScrabi/NewPipe/issues/84)
 Subtasks
 -------
 
