@@ -1,5 +1,5 @@
 
-These are the properties each video streaming service has. Manually updated, please help.
+These are the properties each video streaming service has. Manually updated, please help to fill this in.
 
 Feature             | YouTube                | Vimeo                  | Dailymotion
 --------------------|------------------------|------------------------|------------------
