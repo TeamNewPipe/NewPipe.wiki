@@ -1,6 +1,3 @@
-TODO
-====
-
 * Improved Downloading
 * Bookmarks -- local offline https://github.com/theScrabi/NewPipe/issues/14
     - bookmark folder support
