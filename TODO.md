@@ -14,7 +14,7 @@
     - play through them
 * Subtitles https://github.com/theScrabi/NewPipe/issues/55
 * Orbot support
-* support direct video links in search bar https://github.com/theScrabi/NewPipe/issues/35
+* support direct video links in search bar <https://github.com/theScrabi/NewPipe/issues/35
 * Search bar suggestions https://github.com/theScrabi/NewPipe/issues/5
    - backend is done 
-* Play video in background/while screen is locked https://github.com/theScrabi/NewPipe/issues/63
+* Play video in background/while screen is locked <https://github.com/theScrabi/NewPipe/issues/63>,<https://github.com/theScrabi/NewPipe/issues/98>,<https://github.com/theScrabi/NewPipe/issues/76>
