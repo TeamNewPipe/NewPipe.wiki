@@ -7,12 +7,12 @@ View history                  | [#6](https://github.com/theScrabi/NewPipe/issues
 Search history                | [#6](https://github.com/theScrabi/NewPipe/issues/6)
 Orbot support                 | [#39](https://github.com/theScrabi/NewPipe/issues/39)
 Subtitles                     | [#55](https://github.com/theScrabi/NewPipe/issues/55)
-Channels support              | [#57](https://github.com/theScrabi/NewPipe/issues/57)
+Channels support              | [#2](https://github.com/theScrabi/NewPipe/issues/2), [#57](https://github.com/theScrabi/NewPipe/issues/57)
 Video links in search bar     | [#35](https://github.com/theScrabi/NewPipe/issues/35)
 Search bar suggestions        | [#5](https://github.com/theScrabi/NewPipe/issues/5)
-Playlists support             | [#54](https://github.com/theScrabi/NewPipe/issues/54)
-Play in background            | [#63](https://github.com/theScrabi/NewPipe/issues/63), [#98](https://github.com/theScrabi/NewPipe/issues/98), [#7](https://github.com/theScrabi/NewPipe/issues/76)
-
+Playlists support             | [#54](https://github.com/theScrabi/NewPipe/issues/54), [#98](https://github.com/theScrabi/NewPipe/issues/98)
+Play in background            | [#63](https://github.com/theScrabi/NewPipe/issues/63), [#76](https://github.com/theScrabi/NewPipe/issues/76), [#98](https://github.com/theScrabi/NewPipe/issues/98)
+Handle SHARE intents          | 
 Subtasks
 -------
 
