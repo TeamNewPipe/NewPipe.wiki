@@ -1,20 +1,37 @@
-* Improved Downloading
-* Bookmarks -- local offline https://github.com/theScrabi/NewPipe/issues/14
-    - bookmark folder support
-    - bookmarks export, preferably in portable format eg JSON
-* View history
-* Search history https://github.com/theScrabi/NewPipe/issues/6
-* Channels support https://github.com/theScrabi/NewPipe/issues/57
-    - Search channels
-    - Display general information about channels
-    - Subscribe to channels
-    - Watch videos from a channel
-* Playlists support https://github.com/theScrabi/NewPipe/issues/54
-    - search for them
-    - play through them
-* Subtitles https://github.com/theScrabi/NewPipe/issues/55
-* Orbot support
-* support direct video links in search bar <https://github.com/theScrabi/NewPipe/issues/35
-* Search bar suggestions https://github.com/theScrabi/NewPipe/issues/5
-   - backend is done 
-* Play video in background/while screen is locked <https://github.com/theScrabi/NewPipe/issues/63>,<https://github.com/theScrabi/NewPipe/issues/98>,<https://github.com/theScrabi/NewPipe/issues/76>
+
+Feature                       | Issue Ticket(s)
+------------------------------|--------------
+Improved Downloading          | [#13](https://github.com/theScrabi/NewPipe/issues/13), [#22](https://github.com/theScrabi/NewPipe/issues/22), [#42](https://github.com/theScrabi/NewPipe/issues/42), [#44](https://github.com/theScrabi/NewPipe/issues/44), [#95](https://github.com/theScrabi/NewPipe/issues/95)
+Bookmarks -- local offline    | [#14](https://github.com/theScrabi/NewPipe/issues/14)
+View history                  | [#6](https://github.com/theScrabi/NewPipe/issues/6)
+Search history                | [#6](https://github.com/theScrabi/NewPipe/issues/6)
+Orbot support                 | [#39](https://github.com/theScrabi/NewPipe/issues/39)
+Subtitles                     | [#55](https://github.com/theScrabi/NewPipe/issues/55)
+Channels support              | [#57](https://github.com/theScrabi/NewPipe/issues/57)
+Video links in search bar     | [#35](https://github.com/theScrabi/NewPipe/issues/35)
+Search bar suggestions        | [#5](https://github.com/theScrabi/NewPipe/issues/5)
+Playlists support             | [#54](https://github.com/theScrabi/NewPipe/issues/54)
+Play in background            | [#63](https://github.com/theScrabi/NewPipe/issues/63), [#98](https://github.com/theScrabi/NewPipe/issues/98), [#7](https://github.com/theScrabi/NewPipe/issues/76)
+
+Subtasks
+-------
+
+###Bookmarks
+* Bookmark folders
+    - group bookmarks into related, labeled sets
+* Bookmarks export
+    - preferably into portable format, eg JSON
+    
+###Channels support
+* Search for channels
+* Search within channels
+* Display general information about channels
+* Subscribe to channels
+* Watch videos from a channel
+
+###Playlists support
+* Search for playlists
+* Search within playlists?
+* Play through playlists
+
+
