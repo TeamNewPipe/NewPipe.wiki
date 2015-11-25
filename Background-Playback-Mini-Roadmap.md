@@ -8,4 +8,28 @@
     - classed as a `LOW` priority notification in material notification design
 3. Listen for changes in audio focus
 
+[ ] wifi lock
+[ ] cpu lock
+[ ] audio focus request
+[ ] audio focus change listener
+[ ] AUDIO_BECOMING_NOISY intent listener
+[ ] notification+controls
+[x]     ongoing
+[x]     priority
+[x]     category
+[ ]     navigation behaviour
+[x]     progress bar
+[ ]     media controls
+[ ]         button icons
+[x] run in thread
+[ ] clean up after playback properly
+[ ] translation strings
+[ ] listen for completion
+[ ] lock screen controls
+        5.0+:
+[ ]         public-private fields of Notification
+        <5.0:
+[ ]         implement RemoteControlClient
+
+
 A lot of these suggestions are taken from <http://developer.android.com/design/patterns/notifications.html>
