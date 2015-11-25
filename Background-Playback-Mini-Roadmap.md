@@ -15,11 +15,12 @@ thought the following would be parsed by GFM, but nevermind.
 [ ] audio focus request
 [ ] audio focus change listener
 [ ] AUDIO_BECOMING_NOISY intent listener
+[ ]  
 [ ] notification+controls
 [x]     ongoing
 [x]     priority
 [x]     category
-[ ]     navigation behaviour
+[ ]     navigation behaviour - Return to corresponding `VideoItemDetailAcitivity` on notification
 [x]     progress bar
 [ ]     media controls
 [ ]         button icons
