@@ -8,6 +8,8 @@
     - classed as a `LOW` priority notification in material notification design
 3. Listen for changes in audio focus
 
+thought the following would be parsed by GFM, but nevermind.
+```
 [ ] wifi lock
 [ ] cpu lock
 [ ] audio focus request
@@ -30,6 +32,6 @@
 [ ]         public-private fields of Notification
         <5.0:
 [ ]         implement RemoteControlClient
-
+```
 
 A lot of these suggestions are taken from <http://developer.android.com/design/patterns/notifications.html>
