@@ -15,7 +15,6 @@ thought the following would be parsed by GFM, but nevermind.
 [ ] audio focus request
 [ ] audio focus change listener
 [ ] AUDIO_BECOMING_NOISY intent listener
-[ ]  
 [ ] notification+controls
 [x]     ongoing
 [x]     priority
