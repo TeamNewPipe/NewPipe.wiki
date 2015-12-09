@@ -15,6 +15,8 @@ Play in background            | [#28](https://github.com/theScrabi/NewPipe/issue
 Handle SHARE intents          | [#84](https://github.com/theScrabi/NewPipe/issues/84)
 Sleep timer                   | [#27](https://github.com/theScrabi/NewPipe/issues/27)
 UPnP / DLNA output support    | [#105](https://github.com/theScrabi/NewPipe/issues/105)
+Themes support                | [#109](https://github.com/theScrabi/NewPipe/issues/109)
+Video Search sorting & filters| [#110](https://github.com/theScrabi/NewPipe/issues/110)
 
 Subtasks
 -------
