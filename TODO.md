@@ -12,7 +12,7 @@ Video links in search bar     | [#35](https://github.com/theScrabi/NewPipe/issue
 Search bar suggestions        | [#5](https://github.com/theScrabi/NewPipe/issues/5)
 Playlists support             | [#54](https://github.com/theScrabi/NewPipe/issues/54), [#98](https://github.com/theScrabi/NewPipe/issues/98)
 Play in background            | [#28](https://github.com/theScrabi/NewPipe/issues/28), [#63](https://github.com/theScrabi/NewPipe/issues/63), [#76](https://github.com/theScrabi/NewPipe/issues/76), [#98](https://github.com/theScrabi/NewPipe/issues/98)
-Handle SHARE intents          | [#84](https://github.com/theScrabi/NewPipe/issues/84), [#84](https://github.com/theScrabi/NewPipe/issues/98)
+Handle SHARE intents          | [#84](https://github.com/theScrabi/NewPipe/issues/84), [#98](https://github.com/theScrabi/NewPipe/issues/98)
 Sleep timer                   | [#27](https://github.com/theScrabi/NewPipe/issues/27)
 UPnP / DLNA output support    | [#105](https://github.com/theScrabi/NewPipe/issues/105)
 Themes support                | [#109](https://github.com/theScrabi/NewPipe/issues/109)
