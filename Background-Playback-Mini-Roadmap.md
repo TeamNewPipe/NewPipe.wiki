@@ -25,7 +25,6 @@ thought the following would be parsed by GFM, but nevermind.
 [ ]         button icons
 [x] run in thread
 [ ] clean up after playback properly
-[ ] translation strings
 [ ] listen for completion
 [ ] lock screen controls
         5.0+:
