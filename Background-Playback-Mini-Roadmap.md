@@ -19,7 +19,7 @@ thought the following would be parsed by GFM, but nevermind.
 [x]     ongoing
 [x]     priority
 [x]     category
-[ ]     navigation behaviour - Return to corresponding `VideoItemDetailAcitivity` on notification
+[x]     navigation behaviour - Return to corresponding `VideoItemDetailAcitivity` on notification
 [x]     progress bar
 [ ]     media controls
 [ ]         button icons
