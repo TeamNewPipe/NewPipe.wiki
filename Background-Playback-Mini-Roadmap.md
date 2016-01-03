@@ -19,16 +19,15 @@ thought the following would be parsed by GFM, but nevermind.
 [x]     ongoing
 [x]     priority
 [x]     category
-[ ]     navigation behaviour
-[ ]     return to VideoItemDetail page on notification tap
+[x]     return to VideoItemDetail page on notification tap
 [x]     progress bar
 [x]     media controls
 [ ]         button icons
 [x] run in thread
 [x] clean up after playback properly
-[ ] translation strings
+[x] translation strings
 [x] listen for completion
-[ ] lock screen controls
+[x] lock screen controls
         5.0+:
 [ ]         public-private fields of Notification
        <5.0:
