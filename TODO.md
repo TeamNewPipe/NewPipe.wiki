@@ -5,7 +5,6 @@ Improved Downloading          | [#13](https://github.com/theScrabi/NewPipe/issue
 Bookmarks -- local offline    | [#14](https://github.com/theScrabi/NewPipe/issues/14)
 View history                  | [#6](https://github.com/theScrabi/NewPipe/issues/6)
 Search history                | [#6](https://github.com/theScrabi/NewPipe/issues/6)
-Orbot support                 | [#39](https://github.com/theScrabi/NewPipe/issues/39)
 Subtitles                     | [#55](https://github.com/theScrabi/NewPipe/issues/55)
 Channels support              | [#2](https://github.com/theScrabi/NewPipe/issues/2), [#57](https://github.com/theScrabi/NewPipe/issues/57)
 Video links in search bar     | [#35](https://github.com/theScrabi/NewPipe/issues/35)
