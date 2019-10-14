@@ -1,1 +1,3 @@
-Welcome to the NewPipe wiki!
+Welcome to the NewPipe wiki. You can find some resources on the sidebar! Or here.
+
+[Note] The [CONTRIBUTING](CONTRIBUTING) page on the wiki is just a mirror of [the file in the project](https://github.com/TeamNewPipe/NewPipe/blob/4a76ba437610d112726cf72f59ec8f23261de6ad/.github/CONTRIBUTING.md). If its out of date, feel free to update it!
