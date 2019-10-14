@@ -12,7 +12,7 @@ Once you have installed Android Studio, either fork the repo ([main repo](https:
 
 
 # Fix A Problem!
-[ Important ] Please read the [CONTRIBUTING Guidelines](https://github.com/TeamNewPipe/NewPipe/wiki/CONTRIBUTING.md-mirror) before you start your next fix/awesome feature!
+[ Important ] Please read the [CONTRIBUTING Guidelines]([CONTRIBUTING](CONTRIBUTING.md-mirror) ) before you start your next fix/awesome feature!
 (Coming Soon)
 
 ### [This section is a WIP]
