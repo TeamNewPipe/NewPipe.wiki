@@ -12,6 +12,7 @@ Once you have Android Studio, fork the repo if you want to submit your changes, 
 
 
 # Fix A Problem!
+[ Important ] Please read the [CONTRIBUTING Guidelines](https://github.com/TeamNewPipe/NewPipe/wiki/CONTRIBUTING.md-mirror) before you start your next fix/awesome feature!
 (Coming Soon)
 
 ### [This section is a WIP]
