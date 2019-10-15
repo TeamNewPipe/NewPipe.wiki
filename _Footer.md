@@ -1,0 +1,1 @@
+The Primary Docs Are Found On The Projects [Main Site](https://teamnewpipe.github.io/documentation/)
