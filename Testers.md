@@ -5,7 +5,7 @@ If you want to help us, please add yourself to the list below. When listed below
 ## KitKat
 Old, but gold. We know NewPipe is popular on one of the first widely spread Android OS due to its small APK size and low hardware requirements. We devs don't have KitKat devices and the KitKat AVDs are not that reliable.
 
-- hey! This list is empty. Be the first one on it :P
+- hey! This list is empty. Be the first one on it!
 
 ## Android TV
 We not only need pure Android TVs, but also devices running AOSP on TVs. Simply everything which can be controlled with a remote :)
