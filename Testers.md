@@ -6,6 +6,7 @@ If you want to help us, please add yourself to the list below. When listed below
 Old, but gold. We know NewPipe is popular on one of the first widely spread Android OS's due to the small size of the APK and low hardware requirements. Us devs don't have KitKat devices and the KitKat AVDs are not that reliable.
 
 - [@mqus](https://github.com/mqus)
+- [Domiuns](https://github.com/Domiuns)
 - Hey! This list is too short. Be the second one on it!
 
 ## Android TV
