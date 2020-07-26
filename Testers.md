@@ -7,6 +7,7 @@ Old, but gold. We know NewPipe is popular on one of the first widely spread Andr
 
 - [@mqus](https://github.com/mqus)
 - [@Domiuns](https://github.com/Domiuns)
+- [@MD77MD](https://github.com/MD77MD)
 - Hey! This list is too short. Be the second one on it!
 
 ## Android TV
