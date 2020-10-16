@@ -5,7 +5,7 @@ The developers sometimes need additional info about your problem, because they c
 You'll be asked by a developer to generate additional info and send it to a dev's email address. Please do not post the additional info on GitHub, because it might contain sensitive information about your NewPipe usage.
 
 ## Generate a HAR
-A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network traffic you caused while using NewPipe. This information is not logged when using the normal NewPipe version. To get this info, you'll need to install a debugging version of NewPipe. When asking you to generate a HAR, the dev should provide you a debugging version. If this is not the case, don't hesitate to ask for one!
+A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network traffic you caused while using NewPipe. Logging this information is not possible with the "normal" NewPipe version. To stil get this info, you'll need to install a debugging version of NewPipe. When asking you to generate a HAR, the dev should provide you a debugging version. If this is not the case, don't hesitate to ask for one!
 
 1. [Enable USB debugging](https://developer.android.com/studio/debug/dev-options#enable).
 2. Connect your phone to your PC through USB
