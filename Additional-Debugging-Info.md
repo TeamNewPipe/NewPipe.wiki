@@ -16,7 +16,7 @@ A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network tr
 
 ![click on inspect](https://user-images.githubusercontent.com/17365767/96285447-44b88880-0fdf-11eb-98ad-2f2c522f37ab.png)
 
-6. In the Chrome DevTools, go to the "Network" tab.
+6. Open the Chrome DevTools (F12) and go to the "Network" tab.
 7. Reproduce the problem.
 8. In the Chrome DevTools, save the network traffic as HAR: 
 
