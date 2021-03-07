@@ -7,9 +7,9 @@ You'll be asked by a developer to generate additional information and send it to
 ## Generate a HAR
 A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network traffic you caused while using NewPipe. Logging this information is not possible with the "normal" NewPipe version. To get this sensitive information, you will need to install a debugging version of NewPipe. When asking you to generate a HAR, the dev should provide you a debugging version. If this is not the case, don't hesitate to ask for one!
 
-1. [Enable USB debugging](https://developer.android.com/studio/debug/dev-options#enable).
+1. [Enable USB debugging on your ANdroid device](https://developer.android.com/studio/debug/dev-options#enable).
 2. Connect your phone to your PC through USB.
-3. Open Chrome, type `chrome://inspect` into the address bar.
+3. Open Chrome on your PC, type `chrome://inspect` into the address bar.
 4. You will see a dialog box asking to enable USB debugging for your computer (identified by its fingerprint). Agree to it.
 4. Open that debug version of NewPipe on your phone.
 5. Select the NewPipe debug version in Chrome: 
