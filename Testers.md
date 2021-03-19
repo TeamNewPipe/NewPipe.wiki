@@ -16,6 +16,9 @@ Old, but gold. We know NewPipe is popular on one of the first widely spread Andr
 ## Android 10
 
 - [@Poolitzer](https://github.com/Poolitzer)
+
+## Android 11
+
 - [@mhmdanas](https://github.com/mhmdanas)
 
 ## Android TV
