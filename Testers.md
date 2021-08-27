@@ -26,6 +26,7 @@ We not only need testers for pure Android TVs, but also devices running AOSP on 
 
 If you have a TV :tv:, your name should be here
 - [@B0pol](https://github.com/B0pol)
+- [@zubayy](https://github.com/zubayy)
 - [@epicincognito](https://github.com/epicincognito)
 - Waiting for you ;-)
 
