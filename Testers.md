@@ -21,6 +21,10 @@ Old, but gold. We know NewPipe is popular on one of the first widely spread Andr
 
 - [@mhmdanas](https://github.com/mhmdanas)
 
+## Android 12
+
+- [@Poolitzer](https://github.com/Poolitzer)
+
 ## Android TV
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
 
