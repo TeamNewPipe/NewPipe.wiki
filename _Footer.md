@@ -1,1 +1,1 @@
-The **primary docs** are found on [the project's website](https://teamnewpipe.github.io/documentation/).
+The **primary docs** are found on [the project's website](https://teamnewpipe.github.io/documentation/)
