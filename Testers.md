@@ -7,11 +7,15 @@ Old, but gold. We know NewPipe is popular on one of the first widely spread Andr
 
 - [@mqus](https://github.com/mqus)
 - [@MD77MD](https://github.com/MD77MD)
-- Hey! This list is too short. Be the third one on it!
+- [@litetex](https://github.com/litetex)
 
 ## Android 6
 
 - [@mhmdanas](https://github.com/mhmdanas)
+
+## Android 9
+
+- [@litetex](https://github.com/litetex)
 
 ## Android 10
 
