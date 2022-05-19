@@ -23,11 +23,12 @@ Old, but gold. We know NewPipe is popular on one of the first widely spread Andr
 
 ## Android 11
 
-- [@mhmdanas](https://github.com/mhmdanas)
+- Add your name here :)
 
 ## Android 12
 
 - [@Poolitzer](https://github.com/Poolitzer)
+- [@mhmdanas](https://github.com/mhmdanas)
 
 ## Android TV
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
