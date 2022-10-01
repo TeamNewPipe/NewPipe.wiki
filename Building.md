@@ -11,7 +11,4 @@ Due to security restrictions on most versions of Android, development releases c
 4. Import the data from step 1 via "Settings>Content>Import Database"
 
 # Fix A Problem!
-[ Important ] Please read the [CONTRIBUTING Guidelines](CONTRIBUTING.md-mirror) before you start your next fix/awesome feature!
-(Coming Soon)
-
-### [This section is a WIP]
+Please read the [CONTRIBUTING Guidelines](https://github.com/TeamNewPipe/NewPipe/blob/dev/.github/CONTRIBUTING.md) before you start your next fix/awesome feature!
