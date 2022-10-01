@@ -1,0 +1,1 @@
+Please see https://github.com/TeamNewPipe/NewPipe/blob/dev/.github/CONTRIBUTING.md
