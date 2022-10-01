@@ -1,4 +1,4 @@
-1. Create your PR (ideally ask in an issue if that is a good idea what you want to do)
+1. Create your PR
 2. Wait for a maintainer review
 3. Do the requested changes, and answer any questions raised by the reviewer(s)
 4. Rebase on `dev` if necessary:
