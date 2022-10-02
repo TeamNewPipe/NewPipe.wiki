@@ -24,13 +24,15 @@ Support for this version has been dropped.
 - [@Poolitzer](https://github.com/Poolitzer)
 - [@opusforlife2](https://github.com/opusforlife2)
 
+## Android 13
+
+- Add your name here :)
+
 ## Android TV
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
 
 If you have a TV :tv:, your name should be here
-- [@B0pol](https://github.com/B0pol)
-- [@zubayy](https://github.com/zubayy)
-- [@epicincognito](https://github.com/epicincognito)
+- [@migbox](https://github.com/migbox)
 - Waiting for you ;-)
 
 ## Battery optimized devices
