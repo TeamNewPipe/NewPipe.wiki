@@ -33,6 +33,7 @@ We not only need testers for pure Android TVs, but also devices running AOSP on 
 
 If you have a TV :tv:, your name should be here
 - [@migbox](https://github.com/migbox)
+- [@IMMalebolgia](https://github.com/IMMalebolgia)
 - Waiting for you ;-)
 
 ## Battery optimized devices
