@@ -32,8 +32,8 @@ Support for this version has been dropped.
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
 
 If you have a TV :tv:, your name should be here
-- [@migbox](https://github.com/migbox)
-- [@IMMalebolgia](https://github.com/IMMalebolgia)
+- [@migbox](https://github.com/migbox) - Sony TV
+- [@IMMalebolgia](https://github.com/IMMalebolgia) - Amazon Fire TV Stick (`4K` and `4K Max`)
 - Waiting for you ;-)
 
 ## Battery optimized devices
