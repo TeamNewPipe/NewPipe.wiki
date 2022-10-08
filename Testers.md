@@ -34,6 +34,7 @@ We not only need testers for pure Android TVs, but also devices running AOSP on 
 If you have a TV :tv:, your name should be here
 - [@migbox](https://github.com/migbox) - Sony TV
 - [@IMMalebolgia](https://github.com/IMMalebolgia) - Amazon Fire TV Stick (`4K` and `4K Max`)
+- [@NeloKa61](https://github.com/NeloKa61) - TV Box (B860H)
 - Waiting for you ;-)
 
 ## Battery optimized devices
