@@ -13,7 +13,6 @@ Support for this version has been dropped.
 ## Android 10
 
 - [@Poolitzer](https://github.com/Poolitzer)
-- [@opusforlife2](https://github.com/opusforlife2)
 
 ## Android 11
 
@@ -22,11 +21,14 @@ Support for this version has been dropped.
 ## Android 12
 
 - [@Poolitzer](https://github.com/Poolitzer)
-- [@opusforlife2](https://github.com/opusforlife2)
 
 ## Android 13
 
 - Add your name here :)
+
+## Android 14
+
+- [@opusforlife2](https://github.com/opusforlife2)
 
 ## Android TV
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
