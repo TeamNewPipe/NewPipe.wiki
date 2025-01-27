@@ -2,10 +2,6 @@ To ensure NewPipe is running on all supported Android versions and different har
 
 If you want to help us, please add yourself to the list below. When listed below, we will @mention you when your help is needed. Thank you in advance!
 
-## Android 4.4 - KitKat
-
-Support for this version has been dropped.
-
 ## Android 9
 
 - [@litetex](https://github.com/litetex)
@@ -16,7 +12,7 @@ Support for this version has been dropped.
 
 ## Android 11
 
-- Add your name here :)
+- [@litetex](https://github.com/litetex)
 
 ## Android 12
 
@@ -24,11 +20,16 @@ Support for this version has been dropped.
 
 ## Android 13
 
-- Add your name here :)
+- [@litetex](https://github.com/litetex)
 
 ## Android 14
 
 - [@opusforlife2](https://github.com/opusforlife2)
+- [@litetex](https://github.com/litetex)
+
+## Android 15
+
+- Add your name here :)
 
 ## Android TV
 We not only need testers for pure Android TVs, but also devices running AOSP on TVs. Simply put, everything which can be controlled with a remote. :)
