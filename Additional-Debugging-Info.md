@@ -1,12 +1,10 @@
-# Generate Additional Debugging Info
-
 The developers sometimes need additional info about your problem because they cannot reproduce it. This happens, for example, when a problem is restricted to certain countries or caused by network / proxy settings. Hence the developers may get different responses from a service than you.
 
 You'll be asked by a developer to generate additional information and send it to a developer's email address. **Please do not post the additional info on GitHub**, because it might contain sensitive information about your NewPipe usage.
 
-## Generate System Bug Report
+# Generate System Bug Report
 
-### Step 1: Enable Developer Options
+## Step 1: Enable Developer Options
 
 1. Open **Settings** on your Android device.
 2. Scroll down and tap **About phone**.
@@ -16,7 +14,7 @@ You'll be asked by a developer to generate additional information and send it to
 6. You’ll see a message saying **“You are now a developer.”**
 
 
-### Step 2: Initiate the Generation of the Bug Report
+## Step 2: Initiate the Generation of the Bug Report
 
 1. Go back to **Settings**.
 2. Tap **System** (or **Additional settings**, depending on the device).
@@ -25,7 +23,7 @@ You'll be asked by a developer to generate additional information and send it to
 5. In case you see a dialog asking to choose the report type, choose **Interactive report**
 6. Tap **OK** or **Report**.
 
-### Step 3: Wait for the Report to Generate
+## Step 3: Wait for the Report to Generate
 
 * The bug report may take **30 seconds to several minutes**, depending on device performance.
 * A notification will appear when the report is ready.
@@ -37,7 +35,7 @@ You'll be asked by a developer to generate additional information and send it to
 
 
 
-## Generate a HAR
+# Generate a HAR
 A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network traffic you caused while using NewPipe. Logging this information is not possible with the "normal" NewPipe version. To get this sensitive information, you will need to install a debugging version of NewPipe. When asking you to generate a HAR, the dev should provide you a debugging version. If this is not the case, don't hesitate to ask for one!
 
 1. [Enable USB debugging on your Android device](https://developer.android.com/studio/debug/dev-options#enable).
