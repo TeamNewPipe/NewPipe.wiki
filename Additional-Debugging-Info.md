@@ -28,7 +28,7 @@ You'll be asked by a developer to generate additional information and send it to
 * The bug report may take **30 seconds to several minutes**, depending on device performance.
 * A notification will appear when the report is ready.
 
-### Step 5: Export or Share the Bug Report
+## Step 4: Export or Share the Bug Report
 
 1. Tap the **Bug report generated** notification.
 2. Save it to your device or send it via email to team@newpipe.net. Please do not share this report on GitHub because it might contain sensitive data.
