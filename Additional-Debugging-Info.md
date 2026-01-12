@@ -4,6 +4,39 @@ The developers sometimes need additional info about your problem because they ca
 
 You'll be asked by a developer to generate additional information and send it to a developer's email address. **Please do not post the additional info on GitHub**, because it might contain sensitive information about your NewPipe usage.
 
+## Generate System Bug Report
+
+### Step 1: Enable Developer Options
+
+1. Open **Settings** on your Android device.
+2. Scroll down and tap **About phone**.
+3. Find **Build number**.
+4. Tap **Build number** **7 times** rapidly.
+5. Enter your PIN, pattern, or password if prompted.
+6. You’ll see a message saying **“You are now a developer.”**
+
+
+### Step 2: Initiate the Generation of the Bug Report
+
+1. Go back to **Settings**.
+2. Tap **System** (or **Additional settings**, depending on the device).
+3. Open **Developer options**.
+4. Use the **Bug report** option
+5. In case you see a dialog asking to choose the report type, choose **Interactive report**
+6. Tap **OK** or **Report**.
+
+### Step 3: Wait for the Report to Generate
+
+* The bug report may take **30 seconds to several minutes**, depending on device performance.
+* A notification will appear when the report is ready.
+
+### Step 5: Export or Share the Bug Report
+
+1. Tap the **Bug report generated** notification.
+2. Save it to your device or send it via email to team@newpipe.net. Please do not share this report on GitHub because it might contain sensitive data.
+
+
+
 ## Generate a HAR
 A [HAR](https://en.wikipedia.org/wiki/HAR_(file_format)) contains the network traffic you caused while using NewPipe. Logging this information is not possible with the "normal" NewPipe version. To get this sensitive information, you will need to install a debugging version of NewPipe. When asking you to generate a HAR, the dev should provide you a debugging version. If this is not the case, don't hesitate to ask for one!
 
